@@ -1173,6 +1173,24 @@ public partial class ScmapEditor : MonoBehaviour
 			case "Terrain252B":
 				shaderId = 262;
 				break;
+			case "Terrain400":
+				shaderId = 400;
+				break;
+			case "Terrain401":
+				shaderId = 401;
+				break;
+			case "Terrain402":
+				shaderId = 402;
+				break;
+			case "Terrain400T":
+				shaderId = 410;
+				break;
+			case "Terrain401T":
+				shaderId = 411;
+				break;
+			case "Terrain402T":
+				shaderId = 412;
+				break;
 			default:
 				shaderId = -1;
 				break;
